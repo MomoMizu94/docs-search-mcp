@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docs-search-mcp"
+version = "0.1.0"
+description = "Search a folder of documents by meaning, and offer the search to AI models over MCP"
+readme = "README.md"
+requires-python = ">=3.12"
+# Each build step adds the packages it needs
+dependencies = []
+
+# This makes the docs-search-mcp command call main() in cli.py
+[project.scripts]
+docs-search-mcp = "docs_search_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["docs_search_mcp*"]
