@@ -1,0 +1,16 @@
+# Private plan files. The public explanation is in README.md.
+PLAN.md
+ARCHITECTURE.md
+
+# Local notes, such as the project overview diagram
+docs/
+
+# Local environment
+.venv/
+
+# Generated Python files
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
